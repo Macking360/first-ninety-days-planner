@@ -1,4 +1,6 @@
 # Changelog
+## 0.2.2 (2026-12-09)
+Rules added: "Only what you were told" (no invented warm details) and "Make it concrete" (each action names a place and time from the person's own answers). One matching example. Cold test: ask "where and at what time of day", ask about limits for physical goals, examples no longer give a weekday session to a Sunday-only person.
 ## 0.2.1 (2026-12-09)
 Fixes from a two-person cold test: health scope clarified (fitness habits in, medical and weight targets referred out), week 1 defined, all seven questions required in stage 1, length rule, behaviour targets where no rule of thumb exists.
 ## 0.2.0 (2026-12-09)
